@@ -1,0 +1,11 @@
+{
+  "name": "app-job-root",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start:backend": "yarn --cwd packages/backend start",
+    "start:mobile": "yarn --cwd packages/mobile start"
+  }
+}

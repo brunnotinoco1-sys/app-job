@@ -1,0 +1,15 @@
+node_modules
+.env
+packages/mobile/.expo
+packages/mobile/.expo-shared
+packages/mobile/.vscode
+dist
+*.log
+npm-debug.log*
+.yarn
+.expo
+.android
+.ios
+**/node_modules
+**/dist
+*.sqlite
